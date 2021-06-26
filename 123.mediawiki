@@ -1,0 +1,16 @@
+Без изображений:
+
+{{JobPageHeader
+|headerbgcolor = darkblue
+|headerfontcolor = white
+|stafftype = КОМАНДНЫЙ СОСТАВ
+|imagebgcolor = lightblue
+|jobtitle = Капитан
+|access = Полный
+|additional = Неприменимо
+|difficulty = Очень сложно
+|superior = Космический закон и сама НаноТрейзен
+|duties = Руководить станцией, защищать ядерный диск, предотвращать революции, умирать за все ранее перечисленное.
+|guides = Отсутствуют
+|quote = Чем отличается Ассистент от натренированного наёмного убийцы? Тем, что он серый.
+}}
